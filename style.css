@@ -1,0 +1,466 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #050505;
+    color: white;
+    font-family: "Cormorant Garamond", serif;
+}
+
+h3 {
+    font-weight: 400;
+}
+
+a {
+    text-decoration: none;
+}
+
+#barradenavegaçãopreta {
+    width: 100%;
+    height: 130px;
+    background: #100102;
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    align-items: center;
+    padding: 0 35px;
+}
+
+#barradenavegaçãopreta > a {
+    color: white;
+}
+
+#logo {
+    font-size: 25px;
+    letter-spacing: 5px;
+    color: #DDA719;
+}
+
+#barradenavegação {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 75px;
+}
+
+#barradenavegação a {
+    color: white;
+}
+
+#barradenavegação h3 {
+    font-size: 23px;
+}
+
+#buscabranca {
+    width: 55px;
+    height: 45px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#buscabranca input {
+    display: none;
+}
+
+#buscabranca span {
+    font-family: Arial, sans-serif;
+    font-size: 48px;
+    font-weight: 100;
+    line-height: 1;
+    color: white;
+    transform: rotate(-20deg);
+    display: block;
+}
+
+#cadastrese {
+    width: 300px;
+    height: 50px;
+    border: 1px solid #DDA719;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#cadastrese h3 {
+    color: #DDA719;
+}
+
+#conteudo {
+    width: 100%;
+}
+
+#vinho1 {
+    width: 100%;
+    min-height: 760px;
+    background: #100102;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+#vermelhidão {
+    width: 100%;
+    min-height: 760px;
+    display: grid;
+    grid-template-columns: 34% 66%;
+    align-items: center;
+    padding-left: 8%;
+    position: relative;
+}
+
+#um {
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-top: 30px;
+}
+
+#um > p {
+    font-size: 22px;
+    margin-bottom: 35px;
+    letter-spacing: 0.5px;
+}
+
+#um > h1 {
+    font-size: 65px;
+    font-weight: 400;
+    line-height: 0.95;
+}
+
+#um > h2 {
+    font-size: 65px;
+    font-weight: 400;
+    color: #DDA719;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+#um > h3 {
+    font-size: 25px;
+    line-height: 1.15;
+    text-align: center;
+    align-self: center;
+    margin-left: -20px;
+}
+
+#imagemprincipal {
+    width: 100%;
+    height: 760px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    object-fit: cover;
+}
+
+#imagemprincipal img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.botaoconfira {
+    width: 300px;
+    height: 55px;
+    background: transparent;
+    border: 1px solid #DDA719;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 55px;
+}
+
+.botaoconfira h3 {
+    font-size: 21px;
+}
+
+.botaoconfira a {
+    color: #DDA719;
+}
+
+#preto1 {
+    width: 100%;
+    min-height: 330px;
+    background: #111;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 45px 70px 50px;
+}
+
+#preto1 > h2 {
+    font-size: 25px;
+    color: #DDA719;
+    font-weight: 500;
+    margin-bottom: 45px;
+    letter-spacing: 0.5px;
+}
+
+#beneficios {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.verde {
+    min-height: 190px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    border-right: 1px solid #555;
+    padding: 0 30px;
+}
+
+.verde:last-child {
+    border-right: none;
+}
+
+.verde img {
+    width: 95px;
+    height: 95px;
+    object-fit: contain;
+    margin-bottom: 18px;
+}
+
+.verde h3 {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.verde p {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    text-align: center;
+    color: #ddd;
+}
+
+#branco1 {
+    width: 100%;
+    min-height: 830px;
+    background: #fff;
+    color: #080808;
+    padding: 70px 8% 55px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#branco1 > h2 {
+    font-size: 57px;
+    font-weight: 400;
+    margin-bottom: 70px;
+}
+
+#produtos {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 50px repeat(3, 1fr) 50px;
+    gap: 70px;
+    align-items: center;
+    justify-items: center;
+}
+
+#esquerda,
+#direita {
+    background: none;
+    border: none;
+    font-size: 85px;
+    font-family: Arial, sans-serif;
+    font-weight: 100;
+    cursor: pointer;
+    color: #050505;
+}
+
+.vermelhinho {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.vermelhinho > img {
+    width: 100%;
+    height: 290px;
+    object-fit: cover;
+    background: #050505;
+}
+
+.vermelhinho > h3 {
+    font-size: 29px;
+    margin-top: 20px;
+}
+
+.vermelhinho .botaoconfira {
+    width: 85%;
+    height: 52px;
+    margin-top: 18px;
+    background: #DDA719;
+    border: none;
+}
+
+.vermelhinho .botaoconfira a {
+    color: white;
+}
+
+#carregarmais {
+    width: 600px;
+    height: 75px;
+    background: #DDA719;
+    margin-top: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#carregarmais a {
+    font-family: "Great Vibes", cursive;
+    font-size: 43px;
+    color: white;
+}
+
+#preto2 {
+    width: 100%;
+    min-height: 580px;
+    background: #050505;
+    display: grid;
+    grid-template-columns: 45% 55%;
+    align-items: center;
+}
+
+#imagemfinal {
+    width: 100%;
+    height: 580px;
+    overflow: hidden;
+}
+
+#imagemfinal img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+#encontre {
+    padding: 0 8%;
+}
+
+#encontre h2 {
+    font-size: 55px;
+    font-weight: 400;
+    line-height: 1.05;
+}
+
+#encontre h2 span {
+    color: #DDA719;
+}
+
+#encontre p {
+    font-size: 26px;
+    line-height: 1.4;
+    margin-top: 25px;
+}
+
+#encontre .botaoconfira {
+    width: 90%;
+    height: 80px;
+    background: #DDA719;
+    margin-top: 80px;
+}
+
+#encontre .botaoconfira h3 {
+    font-size: 38px;
+}
+
+#encontre .botaoconfira a {
+    color: white;
+}
+
+#rodapé {
+    width: 100%;
+    min-height: 330px;
+    background: #240306;
+    color: white;
+    display: grid;
+    grid-template-columns: 55% 45%;
+    padding: 55px 7%;
+}
+
+#termosenvio {
+    padding-right: 70px;
+    border-right: 1px solid #DDA719;
+}
+
+#titulo {
+    font-size: 40px;
+    color: #DDA719;
+    margin-bottom: 25px;
+}
+
+#termosenvio p {
+    font-size: 22px;
+    line-height: 1.25;
+    text-align: center;
+}
+
+#redessociais {
+    padding-left: 18%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+#redessociais > h3 {
+    font-size: 40px;
+    color: #DDA719;
+    margin-bottom: 35px;
+}
+
+.rede {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.rede h3 {
+    font-size: 27px;
+}
+
+.rede a {
+    color: white;
+    margin-right: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.redes-sociais {
+    gap: 30px;
+    margin-top: 5px;
+}
+
+.redes-sociais a {
+    margin-right: 0;
+}
+
+.redes-sociais img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.redes-sociais a:hover img {
+    transform: scale(1.1);
+}
